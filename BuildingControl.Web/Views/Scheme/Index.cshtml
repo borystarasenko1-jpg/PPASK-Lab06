@@ -1,0 +1,21 @@
+@model IReadOnlyList<SensorView>
+@{
+    ViewData["Title"] = "Мнемосхема";
+}
+<h2>Мнемосхема системи керування будівлею</h2>
+<div class="scheme">
+    @foreach (SensorView s in Model)
+    {
+        <div class="sensor" data-topic="@s.Topic" data-unit="@s.Unit"
+             style="left: @(s.X)px; top: @(s.Y)px;">
+            <div class="name">@s.Name</div>
+            <div class="value">—</div>
+            <div class="topic">@s.Topic</div>
+        </div>
+    }
+</div>
+<div class="scheme-status" id="scheme-status">Очікування даних від сервера…</div>
+
+@section Scripts {
+    <script src="~/js/scheme.js" asp-append-version="true"></script>
+}

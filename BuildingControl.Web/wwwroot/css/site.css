@@ -1,0 +1,63 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+
+/* Мнемосхема */
+.scheme {
+    position: relative;
+    width: 900px;
+    height: 450px;
+    border: 1px solid #ccc;
+    background: url('/img/building.svg') 0 0 / 100% 100% no-repeat;
+}
+
+.sensor {
+    position: absolute;
+    width: 210px;
+    padding: 6px 10px;
+    background: #fff;
+    border: 2px solid #2b6cb0;
+    border-radius: 6px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, .25);
+    font-size: 14px;
+}
+
+    .sensor .value {
+        font-size: 22px;
+        font-weight: bold;
+        font-family: Consolas, monospace;
+    }
+
+    .sensor .topic {
+        font-size: 11px;
+        color: #777;
+        font-family: Consolas, monospace;
+    }
+
+    .sensor.fresh {
+        background: #e8f6ec;
+    }
+
+.scheme-status {
+    margin-top: 8px;
+    color: #555;
+}
